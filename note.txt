@@ -1,0 +1,32 @@
+Navigator.pushAndRemoveUntil
+
+Lottie
+shared_preferences 2.3.4
+
+...List.generate()
+GestureDetector()
+
+flutter_launcher_icons dependencies
+
+CircleAvatar()
+
+FractionallySizedBox()
+
+LayoutBuilder()
+
+MediaQuery.of(context).size.width
+
+AspectRatio
+
+Expanded(flex: 2, child:) - it takes space as much as possible vertically (similar to flex with span) 
+
+Flexible() automatically shrink the child widget
+
+http 1.2.2
+
+FutureBuilder - wait data before render screen
+
+CircularProgressIndicator();
+
+AnimatedCrossFade()
+
